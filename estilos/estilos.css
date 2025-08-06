@@ -1,0 +1,56 @@
+    .btn-feria {
+        background-color: #e83e8c;
+        color: white;
+        border-radius: 50px;
+        padding: 12px 28px;
+        font-weight: bold;
+        font-size: 1.1rem;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+        transition: all 0.3s ease;
+    }
+
+    .btn-feria:hover {
+      background-color: #d63384;
+      transform: scale(1.05);
+    }
+
+    .custom-tooltip {
+      position: absolute;
+      top: 150px;
+      left: 250px;
+      background: linear-gradient(to right, #fff0f5, #ffe4ec);
+      color: #212529;
+      border: 2px solid #e83e8c;
+      border-radius: 15px;
+      padding: 20px;
+      width: 600px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.3);
+      z-index: 9999;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.3s ease, visibility 0.3s ease;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    .btn-feria:hover+.custom-tooltip {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    .custom-tooltip img {
+        float: left;
+        margin-right: 10px;
+        width: 120px;
+        height: auto;
+        border-radius: 5px;
+    }
+
+     .poema {
+      font-style: italic;
+      border-left: 2px dashed #d63384;
+      padding-left: 15px;
+    }
+
+    .titulo-tooltip {
+      color: #b30059;
+    }
